@@ -1,0 +1,86 @@
+name,region,category,preferences,description,visit_hours,activity_cost,latitude,longitude
+Lalbagh Botanical Garden,Bengaluru,Nature,"Nature,Relaxation",Historic botanical garden with glasshouse,2.0,80,12.9507,77.5848
+Cubbon Park,Bengaluru,Nature,"Nature,Relaxation",Green park in the city centre,1.5,0,12.9763,77.5929
+Bangalore Palace,Bengaluru,Sightseeing,"Sightseeing,Culture",Heritage palace and grounds,2.0,240,12.9988,77.5921
+Visvesvaraya Museum,Bengaluru,Sightseeing,"Sightseeing,Culture",Interactive science and technology exhibits,2.0,100,12.9753,77.6050
+Nandi Hills,Bengaluru,Adventure,"Adventure,Nature",Hilltop viewpoint and short hikes,4.0,50,13.3702,77.6835
+Bannerghatta Biological Park,Bengaluru,Nature,"Nature,Adventure",Wildlife park and nature visit,4.0,300,12.8000,77.5770
+ISKCON Bengaluru,Bengaluru,Culture,"Culture,Relaxation",Large temple complex and cultural visit,1.5,0,13.0108,77.5511
+VV Puram Food Street,Bengaluru,Food,"Food,Culture",Popular street food area,1.5,350,12.9538,77.5682
+Commercial Street,Bengaluru,Sightseeing,"Sightseeing,Food",Busy shopping street and local atmosphere,2.0,200,12.9833,77.6067
+Ulsoor Lake,Bengaluru,Relaxation,"Nature,Relaxation",Urban lake and walking area,1.5,0,12.9817,77.6197
+Mysore Palace,Mysuru,Sightseeing,"Sightseeing,Culture",Historic royal palace,2.5,250,12.3052,76.6552
+Brindavan Gardens,Mysuru,Nature,"Nature,Relaxation",Terraced gardens beside the dam,2.5,100,12.4238,76.5727
+Hawa Mahal,Jaipur,Sightseeing,"Sightseeing,Culture",Historic pink sandstone palace facade,1.5,100,26.9239,75.8267
+Amber Fort,Jaipur,Adventure,"Adventure,Sightseeing,Culture",Hilltop fort complex with courtyards and views,3.0,200,26.9855,75.8513
+Taj Mahal,Agra,Sightseeing,"Sightseeing,Culture",Mausoleum and gardens on the Yamuna riverfront,3.0,250,27.1751,78.0421
+Agra Fort,Agra,Sightseeing,"Sightseeing,Culture",Mughal-era fort and palace complex,2.0,150,27.1795,78.0211
+Red Fort,Delhi,Sightseeing,"Sightseeing,Culture",Historic fort complex in Old Delhi,2.5,100,28.6562,77.2410
+Lodhi Garden,Delhi,Nature,"Nature,Relaxation",Landscaped park with historic tombs,1.5,0,28.5933,77.2197
+Gateway of India,Mumbai,Sightseeing,"Sightseeing,Culture",Harbourfront landmark and public promenade,1.0,0,18.9220,72.8347
+Sanjay Gandhi National Park,Mumbai,Nature,"Nature,Adventure",Large urban national park with trails,3.5,85,19.2147,72.9106
+Victoria Memorial,Kolkata,Sightseeing,"Sightseeing,Culture",Museum and gardens in a marble monument,2.5,50,22.5448,88.3426
+Prinsep Ghat,Kolkata,Relaxation,"Nature,Relaxation",Riverside promenade and historic ghat,1.5,0,22.5595,88.3330
+Marina Beach,Chennai,Relaxation,"Nature,Relaxation",Long urban beach and promenade,1.5,0,13.0500,80.2824
+Kapaleeshwarar Temple,Chennai,Culture,"Culture,Sightseeing",Historic Dravidian-style temple,1.5,0,13.0336,80.2697
+Charminar,Hyderabad,Sightseeing,"Sightseeing,Culture",Historic monument in the old city,1.5,30,17.3616,78.4747
+Golconda Fort,Hyderabad,Adventure,"Adventure,Sightseeing,Culture",Hilltop fort with extensive ramparts,3.0,50,17.3833,78.4011
+Fort Kochi,Kochi,Culture,"Culture,Sightseeing",Heritage quarter with waterfront streets,2.0,0,9.9658,76.2421
+Mattancherry Palace,Kochi,Sightseeing,"Sightseeing,Culture",Historic palace museum in the old quarter,1.5,20,9.9575,76.2590
+Dashashwamedh Ghat,Varanasi,Culture,"Culture,Relaxation",Historic riverfront ghat,1.5,0,25.3060,83.0107
+Sarnath,Varanasi,Culture,"Culture,Sightseeing",Important Buddhist heritage site near the city,2.5,20,25.3811,83.0215
+City Palace,Udaipur,Sightseeing,"Sightseeing,Culture",Palace complex overlooking Lake Pichola,2.5,300,24.5760,73.6835
+Fateh Sagar Lake,Udaipur,Nature,"Nature,Relaxation",Lakefront promenade and boating area,1.5,150,24.6017,73.6772
+Baga Beach,Goa,Relaxation,"Nature,Relaxation",Popular beach area in North Goa,2.0,0,15.5553,73.7517
+Fort Aguada,Goa,Sightseeing,"Sightseeing,Adventure",Coastal fort with sea views,2.0,50,15.4923,73.7737
+Ridge,Shimla,Nature,"Nature,Relaxation",Central open promenade with mountain views,1.5,0,31.1048,77.1734
+Jakhu Temple,Shimla,Adventure,"Adventure,Culture",Hilltop temple reached by a steep walk or local transport,2.0,0,31.1034,77.1960
+Abbey Falls,Coorg,Nature,"Nature,Adventure",Waterfall surrounded by the green coffee-growing landscape of Kodagu,2.0,0,12.4530,75.7200
+Coffee Plantation Visit,Coorg,Nature,"Nature,Food,Relaxation",Guided walk through a sample coffee estate,2.0,250,12.4244,75.7382
+Raja's Seat,Coorg,Nature,"Nature,Relaxation",Garden viewpoint over the hills around Madikeri,1.0,20,12.4209,75.7382
+Hadimba Devi Temple,Manali,Culture,"Culture,Sightseeing",Wooden temple set among cedar forest,1.5,0,32.2487,77.1887
+Solang Valley,Manali,Adventure,"Adventure,Nature",Mountain valley known for outdoor activities and views,3.0,500,32.3167,77.1550
+Jogini Waterfall,Manali,Nature,"Nature,Adventure",Scenic waterfall reached by a local walking trail,2.5,0,32.2820,77.2050
+Itimad-ud-Daulah's Tomb,Agra,Sightseeing,"Sightseeing,Culture",Garden tomb known for its detailed marble inlay work,1.5,100,27.1928,78.0273
+Mehtab Bagh,Agra,Nature,"Nature,Relaxation",Riverside garden with a view across the Yamuna toward the Taj Mahal,1.5,30,27.1794,78.0431
+Akbar's Tomb,Agra,Sightseeing,"Sightseeing,Culture",Large Mughal mausoleum set within landscaped grounds,2.0,30,27.2217,77.9508
+Chamundi Hills,Mysuru,Adventure,"Adventure,Nature",Hilltop viewpoint and temple area above Mysuru,2.0,0,12.2720,76.6700
+St Philomena's Church,Mysuru,Culture,"Culture,Sightseeing",Neo-Gothic church with tall spires and stained-glass windows,1.0,0,12.3180,76.6490
+Jaganmohan Palace,Mysuru,Sightseeing,"Sightseeing,Culture",Former royal palace housing an art gallery,1.5,50,12.3068,76.6520
+City Palace,Jaipur,Sightseeing,"Sightseeing,Culture",Royal palace complex with courtyards and museums,2.5,300,26.9258,75.8237
+Jantar Mantar Jaipur,Jaipur,Sightseeing,"Sightseeing,Culture",Historic observatory with large astronomical instruments,1.5,200,26.9248,75.8246
+Nahargarh Fort,Jaipur,Adventure,"Adventure,Sightseeing",Hilltop fort with views over the Pink City,2.5,100,26.9360,75.8150
+Qutub Minar,Delhi,Sightseeing,"Sightseeing,Culture",UNESCO-listed minaret and surrounding historic complex,2.0,40,28.5245,77.1855
+Humayun's Tomb,Delhi,Sightseeing,"Sightseeing,Culture",Mughal garden tomb and architectural landmark,2.0,40,28.5933,77.2507
+India Gate,Delhi,Relaxation,"Sightseeing,Relaxation",War memorial and open public promenade,1.0,0,28.6129,77.2295
+Marine Drive,Mumbai,Relaxation,"Nature,Relaxation",Curving seafront promenade popular for evening walks,1.5,0,18.9430,72.8238
+Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,Mumbai,Sightseeing,"Sightseeing,Culture",Museum of art and natural history in a heritage building,2.5,100,18.9269,72.8328
+Haji Ali Dargah,Mumbai,Culture,"Culture,Sightseeing",Mosque and tomb on a small island off the coast,1.5,0,18.9820,72.8080
+Indian Museum,Kolkata,Sightseeing,"Sightseeing,Culture","Museum with collections spanning art, archaeology and natural history",2.5,75,22.5576,88.3510
+Howrah Bridge,Kolkata,Sightseeing,"Sightseeing,Culture",Iconic cantilever bridge over the Hooghly River,1.0,0,22.5851,88.3468
+Dakshineswar Kali Temple,Kolkata,Culture,"Culture,Sightseeing",Riverside temple complex north of central Kolkata,2.0,0,22.6550,88.3570
+Fort St George,Chennai,Sightseeing,"Sightseeing,Culture",Historic fort complex with a museum and church,2.0,25,13.0800,80.2870
+Government Museum Chennai,Chennai,Sightseeing,"Sightseeing,Culture","Museum campus with archaeology, art and natural history galleries",2.5,15,13.0690,80.2570
+San Thome Basilica,Chennai,Culture,"Culture,Sightseeing",Coastal basilica built over a historic Christian site,1.0,0,13.0330,80.2780
+Salar Jung Museum,Hyderabad,Sightseeing,"Sightseeing,Culture",Museum with art and historical collections from around the world,2.5,50,17.3713,78.4804
+Chowmahalla Palace,Hyderabad,Sightseeing,"Sightseeing,Culture",Former Nizam palace with courtyards and ceremonial halls,2.0,100,17.3578,78.4717
+Hussain Sagar,Hyderabad,Nature,"Nature,Relaxation",Large city lake with a waterfront promenade,1.5,0,17.4239,78.4738
+Jew Town,Kochi,Culture,"Culture,Sightseeing",Heritage streets lined with antique shops and spice warehouses,1.5,0,9.9580,76.2590
+Kerala Folklore Museum,Kochi,Sightseeing,"Sightseeing,Culture","Museum of regional art, architecture and cultural objects",2.0,100,9.9310,76.3010
+Hill Palace Museum,Kochi,Sightseeing,"Sightseeing,Culture",Former royal residence with a museum and gardens,2.5,30,10.0010,76.3490
+Assi Ghat,Varanasi,Culture,"Culture,Relaxation",Riverfront steps and promenade at the southern edge of the old city,1.5,0,25.2820,83.0060
+Kashi Vishwanath Temple,Varanasi,Culture,"Culture,Sightseeing",Major temple in the historic lanes near the Ganges,1.5,0,25.3109,83.0107
+Tulsi Manas Temple,Varanasi,Culture,"Culture,Sightseeing",Temple with carved inscriptions and a peaceful courtyard,1.0,0,25.2870,82.9990
+Saheliyon-ki-Bari,Udaipur,Nature,"Nature,Relaxation","Garden with fountains, pools and shaded walkways",1.5,50,24.6000,73.6850
+Bagore Ki Haveli,Udaipur,Sightseeing,"Sightseeing,Culture",Historic lakeside mansion with courtyards and exhibits,1.5,100,24.5780,73.6820
+Sajjangarh Monsoon Palace,Udaipur,Sightseeing,"Sightseeing,Nature",Hilltop palace viewpoint overlooking the city and lakes,2.0,100,24.5960,73.6390
+Basilica of Bom Jesus,Goa,Culture,"Culture,Sightseeing",Historic church in Old Goa with a baroque interior,1.5,0,15.5009,73.9114
+Chapora Fort,Goa,Adventure,"Adventure,Sightseeing",Hilltop fort ruins overlooking the coast and river mouth,1.5,0,15.6030,73.7390
+Anjuna Beach,Goa,Relaxation,"Nature,Relaxation",Coastal beach known for rocky shoreline and sunset views,2.0,0,15.5730,73.7400
+Christ Church,Shimla,Culture,"Culture,Sightseeing",Landmark church on the Ridge with a prominent clock tower,1.0,0,31.1048,77.1734
+Viceregal Lodge,Shimla,Sightseeing,"Sightseeing,Culture",Historic hilltop residence with architecture and gardens,2.0,50,31.1020,77.1720
+Kufri,Shimla,Adventure,"Adventure,Nature",Nearby hill destination for mountain scenery and outdoor activities,3.0,100,31.0970,77.2670
+Dubare Elephant Camp,Coorg,Nature,"Nature,Adventure",Riverside forest camp and wildlife experience,3.0,250,12.4590,75.9630
+Namdroling Monastery,Coorg,Culture,"Culture,Sightseeing",Tibetan Buddhist monastery known for its ornate prayer hall,1.5,0,12.4300,75.7380
+Old Manali,Manali,Culture,"Culture,Relaxation","Walkable neighbourhood with cafés, traditional houses and river views",2.0,0,32.2560,77.1800
+Vashisht Temple and Hot Springs,Manali,Relaxation,"Relaxation,Culture",Temple area with traditional hot spring baths,1.5,0,32.1570,77.1770
