@@ -250,7 +250,7 @@ elif page == "Trip planner":
                     "meta": [profile["days"], f"{profile['budget']} · sample estimate"],
                 }],
                 columns=1,
-                height=390,
+                height=440,
                 gallery_id="discovery" + region,
             )
         st.caption(
@@ -351,7 +351,7 @@ elif page == "Trip planner":
             render_photo_gallery(
                 itinerary_cards,
                 columns=1,
-                height=max(220, 220 * len(itinerary_cards) + 50),
+                height=max(360, 320 * len(itinerary_cards) + 40),
                 gallery_id=f"itinerary{region}{selected_day}",
             )
         else:

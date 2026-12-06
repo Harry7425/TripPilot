@@ -2,7 +2,6 @@
 
 import html
 import json
-import math
 
 import streamlit as st
 
@@ -65,23 +64,23 @@ def render_photo_gallery(cards, *, columns=3, height=None, gallery_id="gallery")
         """)
 
     is_itinerary_gallery = bool(cards and cards[0].get("itinerary"))
-    rows = math.ceil(len(cards) / columns)
     content_height = height or (
-        len(cards) * 145 + 30 if is_itinerary_gallery
-        else 30 + rows * 420 + max(0, rows - 1) * 16
+        len(cards) * 320 + 40 if is_itinerary_gallery
+        else 440
     )
     card_data = [{"query": c["query"], "region": c["region"]} for c in cards]
     json_data = json.dumps(card_data, ensure_ascii=False).replace("</", "<\\/")
     doc = f"""    <!doctype html><html><head><meta charset="utf-8"><style>
       @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap');
       *{{box-sizing:border-box}} :root{{--bg:#0A0B0D;--surface:#14161A;--surface2:#1B1E24;--line:#2A2E36;--silver:#9AA3B2;--silver-light:#C3CAD6;--silver-chip:#B4BBC8;--text:#F2F4F7;--crimson:#E0243F;--crimson-hover:#F0344F;--crimson-dim:#8E1A2B}}
-      body{{margin:0;padding:3px;background:transparent;color:var(--text);font-family:Inter,"Segoe UI",system-ui,sans-serif;font-size:14px;line-height:1.5}}
-      .gallery{{display:grid;grid-template-columns:repeat({columns},minmax(0,1fr));gap:16px}}
-      .photo-card{{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--surface);transition:border-color .2s ease}}
-      .hero-card{{grid-column:1 / -1}}
+      body{{margin:0;padding:3px;background:transparent;color:var(--text);font-family:Inter,"Segoe UI",system-ui,sans-serif;font-size:14px;line-height:1.5;overflow:hidden}}
+      .gallery{{display:flex;align-items:stretch;gap:16px;height:420px;padding-bottom:10px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#8E1A2B #2A2E36;overscroll-behavior-x:contain}}
+      .gallery::-webkit-scrollbar{{height:8px}}.gallery::-webkit-scrollbar-track{{background:#2A2E36;border-radius:99px}}.gallery::-webkit-scrollbar-thumb{{background:#8E1A2B;border-radius:99px}}
+      .photo-card{{display:flex;flex:0 0 min({100 / columns:.3f}%,360px);flex-direction:column;height:410px;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--surface);scroll-snap-align:start;transition:border-color .2s ease}}
+      .hero-card{{flex-basis:100%;height:410px}}
       .photo-card:hover{{border-color:var(--crimson-dim)}}
-      .photo-frame{{height:220px;position:relative;overflow:hidden;background:linear-gradient(135deg,#2A2E36,#1B1E24)}}
-      .hero-card{{border-radius:22px}}.hero-card .photo-frame{{height:390px}}
+      .photo-frame{{height:205px;flex:0 0 205px;position:relative;overflow:hidden;background:linear-gradient(135deg,#2A2E36,#1B1E24)}}
+      .hero-card{{border-radius:22px}}.hero-card .photo-frame{{height:390px;flex-basis:390px}}
       .hero-card .photo-frame:after{{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,11,13,.9) 0%,rgba(10,11,13,.58) 48%,rgba(10,11,13,.07) 100%),linear-gradient(0deg,rgba(10,11,13,.55),transparent 48%)}}
       .hero-card .destination-photo{{filter:brightness(.88)}}.hero-copy{{display:none}}
       .hero-message{{position:absolute;z-index:3;left:clamp(20px,5vw,56px);bottom:clamp(20px,5vw,50px);max-width:min(920px,82%);color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.65)}}
@@ -93,15 +92,15 @@ def render_photo_gallery(cards, *, columns=3, height=None, gallery_id="gallery")
       .photo-placeholder{{position:absolute;z-index:2;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--silver-light);font-size:12px;text-align:center;padding:18px}}
       .placeholder-mark{{font-size:25px;color:var(--crimson)}}
       .photo-overlay{{position:absolute;z-index:2;left:12px;bottom:12px;display:none;padding:5px 9px;border-radius:99px;background:rgba(10,11,13,.82);color:var(--text);font:500 11px/1.4 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase}}
-      .photo-copy{{padding:14px 14px 15px}}
+      .photo-copy{{display:flex;min-height:0;flex:1;flex-direction:column;padding:12px}}
       .photo-heading{{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}}
       h3{{font-family:"Space Grotesk",Inter,sans-serif;font-size:15px;letter-spacing:-.015em;line-height:1.25;margin:0;color:var(--text);font-weight:600}}
       .card-score{{display:inline-block;margin-left:8px;color:var(--crimson);font:500 11px/1.3 "JetBrains Mono",monospace;white-space:nowrap}}
       .position{{font:500 11px/1.4 "JetBrains Mono",monospace;color:var(--crimson);letter-spacing:.1em}}
-      p{{font-size:13px;line-height:1.5;margin:8px 0 11px;color:var(--silver);min-height:34px}}
+      p{{font-size:13px;line-height:1.5;margin:8px 0 11px;color:var(--silver);min-height:0;max-height:4.5em;overflow:auto}}
       .meta-row{{display:flex;flex-wrap:wrap;gap:6px}}
       .meta-pill{{font:400 11px/1.4 "JetBrains Mono",monospace;padding:4px 8px;background:var(--surface2);border:1px solid var(--line);color:var(--silver-chip);border-radius:99px}}
-      .photo-credit{{display:inline-block;margin-top:9px;color:var(--silver);font:400 10px/1.4 "JetBrains Mono",monospace;text-decoration:none}}
+      .photo-credit{{display:block;max-height:2.8em;overflow:auto;overflow-wrap:anywhere;margin-top:8px;color:var(--silver);font:400 10px/1.4 "JetBrains Mono",monospace;text-decoration:none;scrollbar-width:thin}}
       .photo-credit:hover{{text-decoration:underline;color:var(--crimson-hover)}}
       .itinerary-gallery{{position:relative;display:grid;gap:12px;margin-left:14px;padding-left:30px}}
       .itinerary-gallery:before{{content:"";position:absolute;left:14px;top:14px;bottom:14px;border-left:2px dashed #8E1A2B}}
@@ -111,16 +110,13 @@ def render_photo_gallery(cards, *, columns=3, height=None, gallery_id="gallery")
       .itinerary-copy{{min-width:0;flex:1}}.itinerary-copy h3{{font-size:16px}}.itinerary-copy p{{margin:5px 0 8px;min-height:0}}
       .stop-marker{{position:absolute;left:-46px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--crimson);box-shadow:0 0 0 5px #0A0B0D;color:#fff;font:500 12px "JetBrains Mono",monospace}}
       @media(prefers-reduced-motion:reduce){{.photo-card,.destination-photo{{transition:none}}}}
-      @media(max-width:760px){{.gallery{{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}.photo-frame{{height:165px}}.hero-card .photo-frame{{height:330px}}.itinerary-card{{align-items:flex-start}}}}
-      @media(max-width:480px){{.gallery{{grid-template-columns:1fr}}.photo-frame{{height:200px}}.hero-card .photo-frame{{height:340px}}.itinerary-card .photo-frame{{flex-basis:92px;width:92px;height:92px}}.itinerary-copy p{{font-size:12px}}.itinerary-card .meta-row{{gap:4px}}.itinerary-card .meta-pill{{font-size:10px;padding:3px 6px}}}}
+      @media(max-width:760px){{.gallery{{height:390px;gap:12px}}.photo-card{{flex-basis:44%;height:380px}}.photo-frame{{height:170px;flex-basis:170px}}.hero-card{{flex-basis:100%;height:340px}}.hero-card .photo-frame{{height:340px;flex-basis:340px}}.itinerary-gallery{{margin-left:10px;padding-left:24px}}.itinerary-gallery:before{{left:11px}}.itinerary-card{{align-items:flex-start;gap:8px;padding:10px}}.itinerary-card .photo-frame{{flex-basis:80px;width:80px;height:80px}}.stop-marker{{left:-38px;width:26px;height:26px}}}}
+      @media(max-width:480px){{.photo-card{{flex-basis:82%;height:380px}}.photo-frame{{height:180px;flex-basis:180px}}.hero-card{{flex-basis:100%;height:340px}}.hero-card .photo-frame{{height:340px;flex-basis:340px}}.itinerary-gallery{{margin-left:8px;padding-left:22px}}.itinerary-gallery:before{{left:10px}}.itinerary-card .photo-frame{{flex-basis:72px;width:72px;height:72px}}.stop-marker{{left:-35px;width:24px;height:24px}}.itinerary-copy h3{{font-size:14px}}.itinerary-copy p{{font-size:12px}}.itinerary-copy .photo-credit{{font-size:9px}}.itinerary-card .meta-row{{gap:4px}}.itinerary-card .meta-pill{{font-size:10px;padding:3px 6px}}}}
     </style></head><body>
     <div class="{'itinerary-gallery' if is_itinerary_gallery else 'gallery'}" id="{safe_id}">{''.join(blocks)}</div>
     <script>
     const entries={json_data};
     const root=document.getElementById("{safe_id}");
-    const resizeFrame=()=>{{if(window.frameElement)window.frameElement.style.height=(root.scrollHeight+6)+'px';}};
-    new ResizeObserver(resizeFrame).observe(root);
-    resizeFrame();
     const clean=s=>{{const el=document.createElement('span');el.innerHTML=s||'';return el.textContent||el.innerText||'';}};
     const meaningful=s=>(s||'').toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g,' ').split(/\\s+/).filter(x=>x.length>2&&!['the','and','for','india','photo','view','near','from','with'].includes(x));
     async function commons(query,region){{
